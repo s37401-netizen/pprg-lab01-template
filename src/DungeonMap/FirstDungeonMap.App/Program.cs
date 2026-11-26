@@ -41,28 +41,67 @@ public static class Program
             { '#', '#', '#', '#', '#' }
         };
 
-        // TODO: wyświetl mapę wierszami za pomocą dwóch pętli.
+        // V TODO: wyświetl mapę wierszami za pomocą dwóch pętli.
+        for (int j = 0; j < map.GetLength(0); j++)
+        {
+            for (int i = 0; i < map.GetLength(1); i++)
+            {
+                Console.Write(map[j, i]);
+            }
+            Console.WriteLine();
+        }
+        
         Console.WriteLine($"Mapa ma {map.GetLength(0)} wiersze i {map.GetLength(1)} kolumn.");
     }
 
     private static void Task2()
     {
-        char[,] map = new char[7, 12];
-        // TODO: wypełnij krawędzie '#', a wnętrze '.'.
+        const int width = 8;
+        const int height = 5;
+        char[,] map = new char[height, width];
+        // V TODO: wypełnij krawędzie '#', a wnętrze '.'.
+        for (int i = 0; i < map.GetLength(0); i++)
+        {
+            for (int j = 0; j < map.GetLength(1); j++)
+            {
+                if (i == 0 || j == 0 || i == height - 1 || j == width - 1)
+                {
+                    map[i, j] = '#';
+                    Console.Write(map[i, j]);
+                }
+                else
+                {
+                    map[i, j] = '.';
+                    Console.Write(map[i, j]);
+                }
+            }
+            Console.WriteLine();
+        }
         MapRenderer.Print(map);
     }
 
     private static void Task3()
     {
-        char[,] map = DungeonMap.Create(12, 7);
-        // TODO: dodaj wyjście, skarb i przeszkody.
+        char[,] map = DungeonMap.Create(12, 10);
+        map[1, 10] = '>';
+        map[8, 4] = '$';
+        map[8, 5] = '#';
+        map[8, 6] = '#';
+        // V TODO: dodaj wyjście, skarb i przeszkody.
         MapRenderer.Print(map);
     }
 
     private static void Task4()
     {
+        int playerX = 1;
+        int playerY = 10;
         char[,] map = DungeonMap.CreateSample();
-        // TODO: wyświetl '@' jako nakładkę, nie zapisując go do mapy.
+        if (map[playerX, playerY] == '.')
+        {
+            map[playerX,playerY] = '@';
+        }
+        
+        // V TODO: wyświetl '@' jako nakładkę, nie zapisując go do mapy.
         MapRenderer.Print(map, PlayerX, PlayerY);
     }
 
