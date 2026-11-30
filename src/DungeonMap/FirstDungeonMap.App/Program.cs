@@ -122,14 +122,44 @@ public static class Program
     {
         char[,] map = DungeonMap.CreateSample();
         MapRenderer.Print(map, PlayerX, PlayerY);
-        Console.WriteLine("TODO: uzupełnij raport mapy.");
+
+        int width = map.GetLength(1);
+        int height = map.GetLength(0);
+
+        int walls = DungeonMap.CountSymbol(map, '#');
+        int floors = DungeonMap.CountSymbol(map, '.');
+        int treasures = DungeonMap.CountSymbol(map, '$');
+
+        bool foundExit = DungeonMap.TryFindSymbol(map, '>', out int exitX, out int exitY);
+        bool foundBang = DungeonMap.TryFindSymbol(map, '!', out int bangX, out int bangY);
+
+        Console.WriteLine($"Rozmiar: {width} × {height}");
+        Console.WriteLine($"Ściany: {walls}");
+        Console.WriteLine($"Podłoga: {floors}");
+        Console.WriteLine($"Skarby: {treasures}");
+        Console.WriteLine(foundExit ? $"Wyjście: x={exitX}, y={exitY}" : "Wyjście: brak"); ;
     }
 
     private static void Task7()
     {
         char[,] map = DungeonMap.CreateSample();
-        // TODO: zaprojektuj własną mapę projektu.
+        // V TODO: zaprojektuj własną mapę projektu.
         MapRenderer.Print(map, PlayerX, PlayerY);
         MapRenderer.PrintLegend();
+        int width = map.GetLength(1);
+        int height = map.GetLength(0);
+
+        int walls = DungeonMap.CountSymbol(map, '#');
+        int floors = DungeonMap.CountSymbol(map, '.');
+        int treasures = DungeonMap.CountSymbol(map, '$');
+
+        bool foundExit = DungeonMap.TryFindSymbol(map, '>', out int exitX, out int exitY);
+        bool foundBang = DungeonMap.TryFindSymbol(map, '!', out int bangX, out int bangY);
+
+        Console.WriteLine($"Rozmiar: {width} X {height} ({width * height} pól)");
+        Console.WriteLine($"Ściany: {walls}");
+        Console.WriteLine($"Podłoga: {floors}");
+        Console.WriteLine($"Skarby: {treasures}");
+        Console.WriteLine(foundExit ? $"Wyjście: x={exitX}, y={exitY}" : "Wyjście: brak"); ;
     }
 }

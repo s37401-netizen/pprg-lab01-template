@@ -27,19 +27,24 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\s37401\\.nuget\\packages\\": {}
+    "C:\\Users\\Legion\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\s37401\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.App\\FirstDungeonMap.App.csproj",
+      "projectUniqueName": "C:\\Users\\Legion\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.App\\FirstDungeonMap.App.csproj",
       "projectName": "FirstDungeonMap.App",
-      "projectPath": "C:\\Users\\s37401\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.App\\FirstDungeonMap.App.csproj",
-      "packagesPath": "C:\\Users\\s37401\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\s37401\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.App\\obj\\",
+      "projectPath": "C:\\Users\\Legion\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.App\\FirstDungeonMap.App.csproj",
+      "packagesPath": "C:\\Users\\Legion\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Legion\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.App\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "C:\\Users\\s37401\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\Legion\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
@@ -52,8 +57,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\s37401\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.Core\\FirstDungeonMap.Core.csproj": {
-              "projectPath": "C:\\Users\\s37401\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.Core\\FirstDungeonMap.Core.csproj"
+            "C:\\Users\\Legion\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.Core\\FirstDungeonMap.Core.csproj": {
+              "projectPath": "C:\\Users\\Legion\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.Core\\FirstDungeonMap.Core.csproj"
             }
           }
         }

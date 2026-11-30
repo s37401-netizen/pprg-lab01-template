@@ -1,20 +1,24 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\s37401\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.Core\\FirstDungeonMap.Core.csproj": {}
+    "C:\\Users\\Legion\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.Core\\FirstDungeonMap.Core.csproj": {}
   },
   "projects": {
-    "C:\\Users\\s37401\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.Core\\FirstDungeonMap.Core.csproj": {
+    "C:\\Users\\Legion\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.Core\\FirstDungeonMap.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\s37401\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.Core\\FirstDungeonMap.Core.csproj",
+        "projectUniqueName": "C:\\Users\\Legion\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.Core\\FirstDungeonMap.Core.csproj",
         "projectName": "FirstDungeonMap.Core",
-        "projectPath": "C:\\Users\\s37401\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.Core\\FirstDungeonMap.Core.csproj",
-        "packagesPath": "C:\\Users\\s37401\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\s37401\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.Core\\obj\\",
+        "projectPath": "C:\\Users\\Legion\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.Core\\FirstDungeonMap.Core.csproj",
+        "packagesPath": "C:\\Users\\Legion\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Legion\\pprg-lab01-template\\src\\DungeonMap\\FirstDungeonMap.Core\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\s37401\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Legion\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
